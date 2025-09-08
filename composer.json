@@ -1,0 +1,27 @@
+{
+    "name": "noefleury/phrest-framework",
+    "description": "Simple framework to build a REST API with PHP",
+    "keywords": ["phrest", "framework", "rest", "api", "php"],
+    "type": "library",
+    "license": "GPL-3.0-or-later",
+    "autoload": {
+        "psr-4": {
+            "NoeFleury\\Phrest\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "NoeFleury\\Phrest\\Tests\\": "tests/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Noé Fleury",
+            "email": "code@noefleury.ch"
+        }
+    ],
+    "minimum-stability": "dev",
+    "require": {
+        "php": "^8.4"
+    }
+}
